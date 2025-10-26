@@ -1,0 +1,149 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.Header {
+  border: solid red 2px;
+} */
+
+body {
+  margin: 0;
+  background-color: #4C0827;
+}
+
+.header-container {
+  /* border: solid green 2px; */
+  background-color: #1a1a1a;
+  color: white;
+
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 30px;
+
+  background: linear-gradient(#111111, #1a1a1a)
+}
+
+.header-name {
+  font-size: 35px;
+  font-family: 'Inter';
+  font-weight: bold;
+  letter-spacing: 4px;
+
+}
+
+ul {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+}
+
+li {
+  margin-right: 20px;
+  font-size: 15px;
+  font-weight: bold;
+  font-family: 'Inter';
+
+  letter-spacing: 2px;
+}
+
+.hero-image {
+  background-image: url(./assets/chess.jpg);
+  background-position: 50% 10%;
+  background-size: cover;
+  /* height: 100vh; */
+  filter: brightness(0.3);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+}
+
+.hero-header {
+  margin: 0;
+  font-size: 75px;
+  letter-spacing: 4px;
+  position: relative;
+  margin-top: 120px;
+}
+
+.hero-subtext {
+  font-weight: bold;
+  font-size: 20px;
+  max-width: 650px;
+  position: relative;
+
+}
+
+.hero {
+  font-family: 'Inter';
+  color: white;
+  position: relative;
+  /* top: 15%; */
+  /* left: 30%; */
+  /* border:solid red 2px */
+  text-align: center;
+  /* align-self: center; */
+  /* border: solid red 2px; */
+  height: 100vh;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+  
+}
+
+.homepage-section1 {
+  background-color: #1a1a1a;
+  height: 800px;
+}
+
+.cow-image {
+  width: 200px;
+}
