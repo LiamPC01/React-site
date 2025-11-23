@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/LiamPC01/React-site",
+  "homepage": "https://liampc01.github.io/react-site",
 
   "scripts": {
     "dev": "vite",
