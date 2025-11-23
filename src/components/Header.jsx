@@ -1,7 +1,7 @@
 function Header() {
     return (
         <div className="header-container">
-            <span className="header-name">Liam Mitchell</span>
+            <span className="header-name">LIAM<br /> MITCHELL</span>
             <nav>
                 <ul>
                     <li>HOMEPAGE</li>

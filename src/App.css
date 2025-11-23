@@ -48,6 +48,7 @@
 body {
   margin: 0;
   background-color: #4C0827;
+  color: white;
 }
 
 .header-container {
@@ -67,9 +68,12 @@ body {
 
 .header-name {
   font-size: 35px;
-  font-family: 'Inter';
-  font-weight: bold;
-  letter-spacing: 4px;
+  /* font-family: 'Inter'; */
+  /* font-weight: bold; */
+  /* letter-spacing: 4px; */
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.5px;
 
 }
 
@@ -107,7 +111,7 @@ li {
   font-size: 75px;
   letter-spacing: 4px;
   position: relative;
-  margin-top: 120px;
+  margin-top: 200px;
 }
 
 .hero-subtext {
@@ -136,14 +140,95 @@ li {
   flex-direction: column;
   /* justify-content: center; */
   align-items: center;
+
+}
+
+.about-section {
+  background-color: #1a1a1a;
+  height: 800px;
+  display: flex;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-container {
+  /* border: solid red 2px; */
+  width: 1000px;
+  height: 200px;
+  display: flex;
+  height: 500px;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.me-image {
+  height: 480px;
+  border-radius: 40px;
+  margin-right: 50px;
+}
+
+
+
+.about-header {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.about-subheader {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+
+}
+
+.about-text {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+
+.github-link {
+  /* border: solid red 2px; */
+}
+
+.github-link:hover {
+  filter: brightness(.7);
+  cursor: pointer;
+}
+
+
+
+.linkedin-link:hover {
+  filter: brightness(.7);
+  cursor: pointer;
+}
+
+
+
+.footer {
+  
+  background-color: #111111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+  /* border:solid red 2px */
+  
   
 }
 
-.homepage-section1 {
-  background-color: #1a1a1a;
-  height: 800px;
+.social-container {
+  display: flex;
+  justify-content: space-between;
+  width: 150px;
 }
 
-.cow-image {
-  width: 200px;
+.social-img {
+  width: 50px;
+  filter: invert(1);
+  /* padding-left: 50px; */
 }
